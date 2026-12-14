@@ -11,10 +11,10 @@ authors:
     given-names: Jordan
     alias: eu-jordangilbert
     affiliation: "TicketWave HQ Ltd"
-    website: "https://ticketwavehq.com/jordan"
+    website: "https://dacros.com/jordan"
 contact:
   - name: "TicketWave HQ Ltd"
-    website: "https://ticketwavehq.com"
+    website: "https://dacros.com/about"
     email: hello@ticketwavehq.com
 repository-code: "https://github.com/TicketWaveHQ/person-entity-check"
 keywords:
